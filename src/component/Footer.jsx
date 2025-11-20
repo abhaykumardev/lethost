@@ -1,0 +1,87 @@
+import React from "react";
+import { FaLinkedin } from "react-icons/fa";
+import { FaFacebook, FaInstagram, FaServer, FaTwitter } from "react-icons/fa6";
+import { Link } from "react-router-dom";
+
+const Footer = () => {
+  return (
+    <div className="py-20 bg-gray-800">
+      <div className="container mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div className="flex flex-col items-start">
+            <div className="flex items-center gap-2 mb-6">
+              <FaServer className="text-gray-500 text-2xl"></FaServer>
+              <span className="text-white font-bold text-2xl">LetHost</span>
+            </div>
+            <p className="text-gray-400 mb-6">
+              Premium web hosting solution with blazing fast speed and reliable
+              performance
+            </p>
+            <div className="flex items-center gap-4 text-gray-400">
+              <FaTwitter className="hover:text-white" />
+              <FaFacebook className="hover:text-white" />
+              <FaLinkedin className="hover:text-white" />
+              <FaInstagram className="hover:text-white" />
+            </div>
+          </div>
+          <div className="flex flex-col items-start">
+                <h3  className="text-2xl text-white font-bold mb-8">Services</h3>
+                <ul className="space-y-4 text-gray-400">
+                   <li className="hover:text-white">
+                    <Link>Web Hosting</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>VPS Hosting</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Dedicated Server</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Domain Name</Link>
+                   </li>
+                </ul>
+          </div>
+
+          <div className="flex flex-col items-start">
+                <h3  className="text-2xl text-white font-bold mb-8">Company</h3>
+                <ul className="space-y-4 text-gray-400">
+                   <li className="hover:text-white">
+                    <Link>About Us</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Blog</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Career</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Press</Link>
+                   </li>
+                </ul>
+          </div>
+
+          <div className="flex flex-col items-start">
+                <h3  className="text-2xl text-white font-bold mb-8">Support</h3>
+                <ul className="space-y-4 text-gray-400">
+                   <li className="hover:text-white">
+                    <Link>Help center </Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Contact</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Privacy policy</Link>
+                   </li>
+                   <li className="hover:text-white">
+                    <Link>Term of Services</Link>
+                   </li>
+                </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Footer;
